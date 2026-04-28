@@ -39,11 +39,11 @@ An end-to-end pipeline was developed for data acquisition, quality control, alig
 - NGS data analysis pipelines
 
 ## Partial Results
-- Successfully processed nanopore sequencing data
-- Generated quality control reports
-- Achieved high-quality alignment to reference genome
-- Identified methylation patterns across genomic regions
-- Preliminary insights into epigenetic biomarkers
+- Successfully processed nanopore sequencing datasets
+- Generated quality control reports using FastQC
+- Performed long-read alignment using Minimap2
+- Established a functional pipeline for epigenomic analysis
+- Initial methylation analysis is underway
 
 ## Project Status
 🚧 Ongoing
