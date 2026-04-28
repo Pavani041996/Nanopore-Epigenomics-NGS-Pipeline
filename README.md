@@ -32,11 +32,11 @@ An end-to-end pipeline was developed for data acquisition, quality control, alig
    - Generated methylation profiles and QC plots
 
 ## Tools & Technologies
-- FastQC
-- Minimap2
-- Nanopolish
-- Python / Bash scripting
-- NGS data analysis pipelines
+- FastQC (quality control)
+- Minimap2 (long-read alignment)
+- Nanopolish (methylation analysis – ongoing)
+- Python & Bash scripting
+- NGS data processing workflows
 
 ## Partial Results
 - Successfully processed nanopore sequencing datasets
